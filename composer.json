@@ -1,0 +1,9 @@
+{
+  "name": "custom/csv-xlsx-merger",
+  "description": "Browser-based CSV and XLSX merger with exact duplicate removal",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "phpoffice/phpspreadsheet": "^2.2 || ^3.0 || ^4.0"
+  }
+}
